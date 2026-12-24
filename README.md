@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi everyone, I'm CrimsonThunder78 🎸
 
-<!--
-**CrimsonThunder78/CrimsonThunder78** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software developer · Getting better at Rust
 
-Here are some ideas to get you started:
+> Hello there, I'm a computer science student. Mostly Python & FastAPI. Native Bulgarian, fluent Arabic. 🍵
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Tech I use:** `Kotlin & Android` · `Java & Kotlin` · `Python & Flask` · `Go & Docker` · `Perl` · `Lua`
+
+### Beyond code
+
+- Into self-hosting and hot sauce
+- Weekends are for side projects and long walks
+
+### Quick intro
+
+- 🗣️ Learning Indonesian & Catalan
+- 🎯 Interested in clean code and automation
+- 🌱 Learning Greek and Indonesian
+
+### Curious about
+
+- clean code
+- automation
